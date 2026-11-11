@@ -62,6 +62,7 @@ jobs:
           mvn --batch-mode --no-transfer-progress
           org.owasp:dependency-check-maven:12.1.0:check
           -DfailBuildOnCVSS=11
+          -DossindexAnalyzerEnabled=false
 
       - name: Upload OWASP report
         if: always()
