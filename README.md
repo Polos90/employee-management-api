@@ -17,7 +17,13 @@ REST API for employee management, developed for the Java Senior technical assess
 - Docker (multi-stage build)
 - Postman collection
 - HTTP request-header logging with sensitive values masked
+El proyecto utiliza Git Flow para organizar el desarrollo:
 
+- main: contiene la versión estable del proyecto.
+- develop: integra los cambios antes de publicarlos.
+- feature/*: ramas destinadas al desarrollo de nuevas funcionalidades.
+
+Los cambios se integran mediante Pull Requests para facilitar su revisión.
 ## Requirements
 
 For local execution:
